@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiết Kế Xe Đồ Chơi</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-circle"></div>
+    </div>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">ToyCarDesign</a>
+        <div class="nav-links">
+            <a href="#home">Tổng Quan</a>
+            <a href="#components">Cấu Trúc</a>
+            <a href="#mechanics">Vận Hành</a>
+        </div>
+    </nav>
+
+    <section id="home" class="section">
+        <div class="hero-content">
+            <h1>Nghệ Thuật Thiết Kế Xe Đồ Chơi</h1>
+            <p>Khám phá sự kết hợp hoàn hảo giữa thẩm mỹ ngoại hình và kỹ thuật cơ khí thu nhỏ bên trong một chiếc xe đồ chơi hiện đại.</p>
+            <a href="#components" class="explore-btn">Bắt đầu khám phá</a>
+        </div>
+    </section>
+
+    <section id="components" class="section">
+        <h2>4 Thành Phần Thiết Kế Cốt Lõi</h2>
+        <div class="component-grid">
+            <div class="component-card" data-title="Khung Vỏ Xe (Chassis & Body)" data-desc="Vỏ xe được thiết kế khí động học từ nhựa ABS nguyên sinh chịu lực tốt hoặc hợp kim kim loại đúc (die-cast) bền bỉ. Đây là phần định hình thẩm mỹ độc đáo, bảo vệ các chi tiết bo mạch bên trong và chịu mọi va đập khi xe vận hành.">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=600&auto=format&fit=crop&q=80" alt="Khung Vỏ Xe">
+                </div>
+                <h3>Khung Vỏ Xe</h3>
+            </div>
+            <div class="component-card" data-title="Hệ Thống Bánh & Trục (Wheels & Axles)" data-desc="Bánh xe thường làm từ cao su tự nhiên hoặc nhựa dẻo nhằm tối ưu hóa độ bám đường và giảm thiểu ma sát trượt. Trục bánh xe được thiết kế thẳng tuyệt đối bằng thép không gỉ để đảm bảo xe di chuyển theo quỹ đạo mượt mà nhất.">
+                <div class="image-wrapper">
+                    <img src="https://thfvnext.bing.com/th/id/OIP.sAo577UiB-RzIjuKph17eAHaHa?w=210&h=211&c=7&r=0&o=7&cb=thfvnextfalcon2&dpr=1.5&pid=1.7&rm=3" alt="Hệ Thống Bánh Xe">
+                </div>
+                <h3>Hệ Thống Bánh Xe</h3>
+            </div>
+            <div class="component-card" data-title="Động Cơ & Hộp Số (Motor & Gearbox)" data-desc="Trái tim của xe đồ chơi có thể là khối động cơ điện DC mini hoặc cơ cấu bánh đà cót (pull-back). Hệ thống bánh răng kỹ thuật số phối hợp chính xác bên trong hộp số giúp biến đổi mô-men xoắn, tạo lực đẩy tối ưu cho xe tăng tốc.">
+                <div class="image-wrapper">
+                    <img src="https://thfvnext.bing.com/th/id/OIP.7fkIMXKzPLopQsfOv4WdAAHaH-?w=179&h=194&c=7&r=0&o=7&cb=thfvnextfalcon2&dpr=1.5&pid=1.7&rm=3" alt="Động Cơ Xe">
+                </div>
+                <h3>Bộ Truyền Động</h3>
+            </div>
+            <div class="component-card" data-title="Mạch Điều Khiển & Nguồn (RC Circuit & Power)" data-desc="Đối với dòng xe điều khiển từ xa, bo mạch IC tích hợp bộ thu sóng RF/Bluetooth chịu trách nhiệm xử lý tín hiệu định hướng. Nguồn điện cung cấp từ pin Lithium-ion hoặc pin AA được bố trí cân bằng trọng tâm giúp xe không bị lật khi rẽ gấp.">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?w=600&auto=format&fit=crop&q=80" alt="Mạch Điều Khiển">
+                </div>
+                <h3>Mạch & Nguồn</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="mechanics" class="section">
+        <div class="mechanics-box">
+            <h2>Tối Ưu Hóa Bố Cục Thể Tích</h2>
+            <p>Một thiết kế xe đồ chơi thành công đòi hỏi sự tính toán chi tiết về mặt phân bổ trọng lượng. Toàn bộ linh kiện nặng như pin và động cơ luôn được ưu tiên đặt ở vị trí thấp nhất và chính giữa khung gầm. Điều này tạo ra trọng tâm thấp, giúp xe giữ được sự ổn định cao khi bo cua ở tốc độ lớn và duy trì độ bền kết cấu qua thời gian dài sử dụng.</p>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-container">
+            <img id="lightbox-img" src="" alt="Zoomed View">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script/script.js"></script>
+</body>
+</html>
